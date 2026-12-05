@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Embodied AI — VLA（视觉语言动作）方向</title>
+    <link>https://github.com/embodied-dashboard</link>
+    <description>视觉语言动作模型（VLA）方向的最新论文与进展。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 05 Dec 2026 10:41:38 -0000</lastBuildDate>
+    <item>
+      <title>WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation</title>
+      <link>https://arxiv.org/abs/2611.25251v1</link>
+      <description><![CDATA[Reinforcement learning (RL) can improve vision-language-action (VLA) policies beyond imitation, but humanoid exploration is unsafe and simulator RL can exploit residual sim-to-real gaps. We present WEVO, a teleoperation-free framework for post-training a whole-body humanoid VLA in an action-conditio]]></description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.25251v1</guid>
+    </item>
+    <item>
+      <title>Zero-Shot VLA Adaptation with Retrieved Guidance</title>
+      <link>https://arxiv.org/abs/2611.10894v1</link>
+      <description><![CDATA[Pre-training large parametric &quot;Vision-Language-Action&quot; (VLA) models on large demonstration datasets has recently yielded promising results for general-purpose manipulation. However, these models still struggle under even small domain shifts relative to the training data, such as changes in camera vi]]></description>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.10894v1</guid>
+    </item>
+    <item>
+      <title>STVLA: Spatial-aware and Temporal-memory forVision-Language-Action Models</title>
+      <link>https://arxiv.org/abs/2611.16589v2</link>
+      <description><![CDATA[Robotic manipulation often requires both spatial scene understanding and task history. However, many vision-language-action (VLA) policies rely primarily on current observations, without explicitly integrating spatial structure and task history. Appearance-based memories can be sensitive to occlusio]]></description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.16589v2</guid>
+    </item>
+    <item>
+      <title>PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation</title>
+      <link>https://arxiv.org/abs/2611.11798v1</link>
+      <description><![CDATA[While imitation learning has made substantial progress toward generalizable robot manipulation through scaling, viewpoint robustness remains a major bottleneck. Visuomotor policies rely heavily on visual inputs, yet images provide an inherently ambiguous signal under viewpoint change: similar scenes]]></description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.11798v1</guid>
+    </item>
+    <item>
+      <title>MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation</title>
+      <link>https://arxiv.org/abs/2612.03290v1</link>
+      <description><![CDATA[Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent features, making state errors difficult to measure or link to failures. We present MetricBridge, the first metric state in]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.03290v1</guid>
+    </item>
+    <item>
+      <title>ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing</title>
+      <link>https://arxiv.org/abs/2611.41252v1</link>
+      <description><![CDATA[Reinforcement learning (RL) inside learned world models (WMs) can post-train vision-language-action (VLA) policies with less physical interaction. However, WM-only training can exploit visual and dynamics prediction errors, degrading transfer to simulators and physical robots. Hybrid training with e]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41252v1</guid>
+    </item>
+    <item>
+      <title>DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models</title>
+      <link>https://arxiv.org/abs/2611.32665v2</link>
+      <description><![CDATA[Vision-language-action (VLA) models have achieved strong results in arm-centric manipulation, yet humanoid whole-body control (WBC) requires dynamic balance and tightly coupled full-body coordination. Existing hierarchical humanoid VLAs typically decouple motion generation from physical execution, l]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.32665v2</guid>
+    </item>
+    <item>
+      <title>Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation</title>
+      <link>https://arxiv.org/abs/2611.08577v3</link>
+      <description><![CDATA[We present Meituan-Robotics-0 (MR0), a vision-language-action foundation model and embodied-agent system for stationary-base desktop manipulation. MR0 combines 147 million vision-language samples with 15,060 hours of curated robot trajectories spanning 12 embodiments. A three-stage training recipe a]]></description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.08577v3</guid>
+    </item>
+    <item>
+      <title>RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience</title>
+      <link>https://arxiv.org/abs/2611.41672v1</link>
+      <description><![CDATA[Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost.]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41672v1</guid>
+    </item>
+    <item>
+      <title>RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation</title>
+      <link>https://arxiv.org/abs/2611.41658v1</link>
+      <description><![CDATA[Humanoid robots promise versatile deployment across domestic and industrial settings by unifying legged mobility with bimanual dexterity. While pretrained vision-language-action (VLA) models, world action models (WAMs), and agentic policies provide broad visuomotor priors, their performance degrades]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41658v1</guid>
+    </item>
+    <item>
+      <title>Deploying Embodied Model with Online Residual Imitation</title>
+      <link>https://arxiv.org/abs/2611.40852v1</link>
+      <description><![CDATA[This paper proposes a new paradigm for online residual imitation learning that aims to reduce the burden of deployment-side adaptation, thereby enabling the deployment of larger-scale pretrained action models for which per-site retraining is impractical. This contrasts with the conventional pipeline]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.40852v1</guid>
+    </item>
+    <item>
+      <title>Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation</title>
+      <link>https://arxiv.org/abs/2611.39453v1</link>
+      <description><![CDATA[Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive scene reconstruction and cross-embodiment motion adaptation. We present Demo2Skill, a Real-to-sim-to-real f]]></description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.39453v1</guid>
+    </item>
+    <item>
+      <title>ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video</title>
+      <link>https://arxiv.org/abs/2611.39194v1</link>
+      <description><![CDATA[Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from on]]></description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.39194v1</guid>
+    </item>
+    <item>
+      <title>DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation</title>
+      <link>https://arxiv.org/abs/2611.32654v2</link>
+      <description><![CDATA[Robot demonstrations provide more than actions to imitate: they reveal how actions change the world and how those changes contribute to task success. Recent world-action models (WAMs) extend vision-language-action (VLA) models by jointly predicting actions and future observations, yet this predictiv]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.32654v2</guid>
+    </item>
+    <item>
+      <title>SurgTAP-3D: A Large-Scale Cross-Surgery Video Dataset with Contact-Aware 3D Motion Tracking</title>
+      <link>https://arxiv.org/abs/2611.11697v1</link>
+      <description><![CDATA[Understanding 3D scene dynamics in minimally invasive surgery (MIS) is a fundamental step toward physically intelligent and autonomous surgical systems. However, existing public datasets offer limited scalability and diversity in real-world clinical scenarios. Moreover, annotations typically focus o]]></description>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.11697v1</guid>
+    </item>
+    <item>
+      <title>Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots</title>
+      <link>https://arxiv.org/abs/2611.37799v1</link>
+      <description><![CDATA[Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling]]></description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.37799v1</guid>
+    </item>
+    <item>
+      <title>Predicting Body-Part Engagement for Humanoid Loco-Manipulation</title>
+      <link>https://arxiv.org/abs/2611.37025v1</link>
+      <description><![CDATA[Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing. The prevailing approaches use vision-language-action models (VLAs) or world action models (WAMs) to generate]]></description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.37025v1</guid>
+    </item>
+    <item>
+      <title>PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation</title>
+      <link>https://arxiv.org/abs/2611.26596v1</link>
+      <description><![CDATA[Robotic vision-language-action (VLA) models can execute diverse individual manipulation skills, yet they still struggle with long-horizon loco-manipulation tasks, where temporal structure, skills, and precision are tightly coupled within a monolithic model. We propose Physically Grounded Execution (]]></description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.26596v1</guid>
+    </item>
+    <item>
+      <title>Learning Heterogeneous Tactile Representation for General Dexterous Manipulation</title>
+      <link>https://arxiv.org/abs/2611.12806v1</link>
+      <description><![CDATA[Tactile sensing is an indispensable modality for contact-rich dexterous manipulation, a capability that hints at the ultimate frontiers of embodied intelligence. However, commercially available tactile sensors are still at a relatively early stage of development, with each type of sensor offering ir]]></description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.12806v1</guid>
+    </item>
+    <item>
+      <title>AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment</title>
+      <link>https://arxiv.org/abs/2612.03001v1</link>
+      <description><![CDATA[Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments. Existing hierarchical approaches often rely on dense oracle guidance or auxiliary object detectors, limiting navigation autonomy and potentially creating s]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.03001v1</guid>
+    </item>
+    <item>
+      <title>QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation</title>
+      <link>https://arxiv.org/abs/2611.40244v1</link>
+      <description><![CDATA[Autonomous quadrupedal loco-manipulation systems remain underexplored. Extending humanoid vision-language-action (VLA) pipelines is not straightforward, as this composite embodiment has no direct kinematic counterpart from which motion references can be retargeted. This raises two open questions: ho]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.40244v1</guid>
+    </item>
+    <item>
+      <title>ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning</title>
+      <link>https://arxiv.org/abs/2611.32639v1</link>
+      <description><![CDATA[Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/failure feedback provides little information about where policies encounter bottlenecks. Moreover, repeated full-task rollout]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.32639v1</guid>
+    </item>
+    <item>
+      <title>Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models</title>
+      <link>https://arxiv.org/abs/2611.27645v1</link>
+      <description><![CDATA[Model-based reinforcement learning (MBRL) can improve pretrained vision-language-action (VLA) policies through imagined experiences. However, existing VLA-MBRL methods primarily rely on large-scale image or video generation world models, incurring large computational overhead. Latent world models of]]></description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.27645v1</guid>
+    </item>
+    <item>
+      <title>Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks</title>
+      <link>https://arxiv.org/abs/2611.28129v1</link>
+      <description><![CDATA[Cities are sensed by many platforms at once: on-board cameras, LiDAR and radar on autonomous vehicles, roadside units at intersections, drones and satellites overhead, and the GNSS traces of millions of trips. Yet most learned representations are built for one platform, one city, and one task. We su]]></description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.28129v1</guid>
+    </item>
+    <item>
+      <title>DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning</title>
+      <link>https://arxiv.org/abs/2611.14092v1</link>
+      <description><![CDATA[We study how to generate diverse, physically executable robot demonstrations for dexterous vision-language-action (VLA) learning. Existing demonstration-generation methods typically rely on costly teleoperated examples. Meanwhile, human hand--object datasets provide a reusable source, but existing t]]></description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.14092v1</guid>
+    </item>
+    <item>
+      <title>SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models</title>
+      <link>https://arxiv.org/abs/2611.41634v1</link>
+      <description><![CDATA[Vision-language-action models (VLAs) are a powerful tool for robot control, presenting a unified architecture that can learn to solve a wide range of tasks and generalize to novel scenes and instructions without requiring human-engineered controllers. However, by embracing end-to-end learned control]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41634v1</guid>
+    </item>
+    <item>
+      <title>HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation</title>
+      <link>https://arxiv.org/abs/2611.41337v1</link>
+      <description><![CDATA[Recent advances in vision-language-action models and whole-body control have rapidly expanded the capabilities of humanoid loco-manipulation, enabling generalist policies to perform increasingly diverse tasks with a single model. However, existing benchmarks often focus on individual tasks or small ]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41337v1</guid>
+    </item>
+    <item>
+      <title>Metric-VLA: Closing the Loop Between 3D Object Pose and Action</title>
+      <link>https://arxiv.org/abs/2611.37830v1</link>
+      <description><![CDATA[Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as &quot;move the bottle 10 cm to the right&quot;. Following these commands requires tracking the object&#x27;s motion and determining how much remains ]]></description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.37830v1</guid>
+    </item>
+    <item>
+      <title>FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator</title>
+      <link>https://arxiv.org/abs/2611.31577v1</link>
+      <description><![CDATA[Fabric manipulation challenges robot policies with changing geometry, self-occlusion, and contact, yet standardized evaluation remains focused on rigid objects. We introduce FabricBench, a benchmark for bimanual fabric manipulation with six tasks spanning garments, silk, and bags, 10,000 simulation-]]></description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.31577v1</guid>
+    </item>
+    <item>
+      <title>Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models</title>
+      <link>https://arxiv.org/abs/2611.31452v1</link>
+      <description><![CDATA[Vision-Language-Action (VLA) models effectively learn action policies from robot demonstrations, but struggle to generalize to changes in object positions and task goals. General multimodal foundation models (MFMs) offer complementary scene understanding and spatial reasoning, but remain slow and un]]></description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.31452v1</guid>
+    </item>
+  </channel>
+</rss>
