@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Embodied AI — 世界模型方向</title>
+    <link>https://github.com/embodied-dashboard</link>
+    <description>机器人 / 具身世界模型（World Model）方向的最新论文与进展。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 16:59:47 -0000</lastBuildDate>
+    <item>
+      <title>WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation</title>
+      <link>https://arxiv.org/abs/2611.25251v1</link>
+      <description><![CDATA[Reinforcement learning (RL) can improve vision-language-action (VLA) policies beyond imitation, but humanoid exploration is unsafe and simulator RL can exploit residual sim-to-real gaps. We present WEVO, a teleoperation-free framework for post-training a whole-body humanoid VLA in an action-conditio]]></description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.25251v1</guid>
+    </item>
+    <item>
+      <title>$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation</title>
+      <link>https://arxiv.org/abs/2612.06431v1</link>
+      <description><![CDATA[Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining ]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.06431v1</guid>
+    </item>
+    <item>
+      <title>EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model</title>
+      <link>https://arxiv.org/abs/2612.07016v1</link>
+      <description><![CDATA[Embodied agents are moving from the laboratory into the open human world, making courteous navigation among people a defining requirement for human-robot coexistence. Elevators, which robots must share with people to serve multi-floor buildings, pose this requirement at its most demanding: within a ]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.07016v1</guid>
+    </item>
+    <item>
+      <title>W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts</title>
+      <link>https://arxiv.org/abs/2612.11015v1</link>
+      <description><![CDATA[Action chunking amortizes inference in vision-language-action policies, but during long-horizon manipulation a single chunk can span several skills. A policy must therefore decide which positions within a chunk need correction and how much of the chunk to execute before replanning. We introduce W-Mo]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.11015v1</guid>
+    </item>
+    <item>
+      <title>RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model</title>
+      <link>https://arxiv.org/abs/2612.12818v1</link>
+      <description><![CDATA[Vision-Language-Action (VLA) models have shown strong potential in robotic manipulation, but imitation-based training primarily encourages them to reproduce demonstrated actions. Such supervision does not explicitly require a model to capture the underlying action dynamics and interaction semantics.]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.12818v1</guid>
+    </item>
+    <item>
+      <title>ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing</title>
+      <link>https://arxiv.org/abs/2611.41252v1</link>
+      <description><![CDATA[Reinforcement learning (RL) inside learned world models (WMs) can post-train vision-language-action (VLA) policies with less physical interaction. However, WM-only training can exploit visual and dynamics prediction errors, degrading transfer to simulators and physical robots. Hybrid training with e]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41252v1</guid>
+    </item>
+    <item>
+      <title>DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models</title>
+      <link>https://arxiv.org/abs/2611.32665v3</link>
+      <description><![CDATA[Vision-language-action (VLA) models have achieved strong results in arm-centric manipulation, yet humanoid whole-body control (WBC) requires dynamic balance and tightly coupled full-body coordination. Existing hierarchical humanoid VLAs typically decouple motion generation from physical execution, l]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.32665v3</guid>
+    </item>
+    <item>
+      <title>GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling</title>
+      <link>https://arxiv.org/abs/2612.13192v1</link>
+      <description><![CDATA[Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fa]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.13192v1</guid>
+    </item>
+    <item>
+      <title>RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience</title>
+      <link>https://arxiv.org/abs/2611.41672v1</link>
+      <description><![CDATA[Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost.]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41672v1</guid>
+    </item>
+    <item>
+      <title>DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation</title>
+      <link>https://arxiv.org/abs/2611.32654v2</link>
+      <description><![CDATA[Robot demonstrations provide more than actions to imitate: they reveal how actions change the world and how those changes contribute to task success. Recent world-action models (WAMs) extend vision-language-action (VLA) models by jointly predicting actions and future observations, yet this predictiv]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.32654v2</guid>
+    </item>
+    <item>
+      <title>Denoising Predictive Coding: End-to-End Generative World Models</title>
+      <link>https://arxiv.org/abs/2612.07941v1</link>
+      <description><![CDATA[World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with t]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.07941v1</guid>
+    </item>
+    <item>
+      <title>AnyWM: One World Model Reads Any VLA&#x27;s Trajectory to Anticipate Hidden Motion</title>
+      <link>https://arxiv.org/abs/2612.11135v1</link>
+      <description><![CDATA[When a ball rolls into a tunnel, a person does not wait for it to come out, but reaches for the exit. Vision-language-action (VLA) models, despite rapid progress in general-purpose manipulation, still struggle with such objects that keep moving while temporarily out of sight. The robot must infer th]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.11135v1</guid>
+    </item>
+    <item>
+      <title>Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models</title>
+      <link>https://arxiv.org/abs/2611.27645v1</link>
+      <description><![CDATA[Model-based reinforcement learning (MBRL) can improve pretrained vision-language-action (VLA) policies through imagined experiences. However, existing VLA-MBRL methods primarily rely on large-scale image or video generation world models, incurring large computational overhead. Latent world models of]]></description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.27645v1</guid>
+    </item>
+    <item>
+      <title>Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks</title>
+      <link>https://arxiv.org/abs/2611.28129v1</link>
+      <description><![CDATA[Cities are sensed by many platforms at once: on-board cameras, LiDAR and radar on autonomous vehicles, roadside units at intersections, drones and satellites overhead, and the GNSS traces of millions of trips. Yet most learned representations are built for one platform, one city, and one task. We su]]></description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.28129v1</guid>
+    </item>
+    <item>
+      <title>WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis</title>
+      <link>https://arxiv.org/abs/2612.13258v1</link>
+      <description><![CDATA[World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hi]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.13258v1</guid>
+    </item>
+    <item>
+      <title>DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play</title>
+      <link>https://arxiv.org/abs/2611.24836v1</link>
+      <description><![CDATA[Learning robot manipulation is constrained by the availability of action-labeled robot data, for both imitation and world models. Humans can demonstrate skills in seconds, but their demonstrations lack the required robot actions. We introduce DiWALI, a framework that learns and improves diffusion po]]></description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.24836v1</guid>
+    </item>
+    <item>
+      <title>Real-Time VLAs with World Model Foresight</title>
+      <link>https://arxiv.org/abs/2612.17132v1</link>
+      <description><![CDATA[The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misali]]></description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.17132v1</guid>
+    </item>
+    <item>
+      <title>HoloMotion-2 Technical Report</title>
+      <link>https://arxiv.org/abs/2611.41643v1</link>
+      <description><![CDATA[Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spannin]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41643v1</guid>
+    </item>
+    <item>
+      <title>PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations</title>
+      <link>https://arxiv.org/abs/2611.28551v1</link>
+      <description><![CDATA[Vision-language-action (VLA) models have advanced robotic manipulation, yet complex tasks requiring both precise 3D contact and long-horizon coordination remain challenging. Most existing studies enhance spatial perception or temporal reasoning in VLAs separately. Spatial methods primarily inject ge]]></description>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.28551v1</guid>
+    </item>
+    <item>
+      <title>ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models</title>
+      <link>https://arxiv.org/abs/2612.13170v1</link>
+      <description><![CDATA[World models learn real-world causal dynamics from action-conditioned videos. Applications in robotic data generation, motion planning, and policy evaluation require faithful action-conditioned visual predictions. However, existing methods largely prioritize visual quality over modeling the causal c]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.13170v1</guid>
+    </item>
+    <item>
+      <title>THING: Driving Frozen Vision-Based Robot Policies by Active Touch</title>
+      <link>https://arxiv.org/abs/2612.09138v1</link>
+      <description><![CDATA[A camera-conditioned robot policy can fail in vision-denied scenes, where its camera cannot observe the object it must manipulate, even if that object remains within reach and touch can sense it. We hypothesize that the visual-token space of a frozen policy can serve as an interface for a sense abse]]></description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.09138v1</guid>
+    </item>
+    <item>
+      <title>VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models</title>
+      <link>https://arxiv.org/abs/2612.13611v1</link>
+      <description><![CDATA[Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned ]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.13611v1</guid>
+    </item>
+    <item>
+      <title>Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation</title>
+      <link>https://arxiv.org/abs/2612.01845v1</link>
+      <description><![CDATA[Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions. While integrating world models enables the anticipation of future states, unconditionally forecasting the entire global scene inherently dilutes a mo]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.01845v1</guid>
+    </item>
+    <item>
+      <title>Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation</title>
+      <link>https://arxiv.org/abs/2611.33993v1</link>
+      <description><![CDATA[Dynamic object manipulation requires maintaining spatial and temporal alignment with targets that continue to move during inference and execution. Although future prediction can inform action correction, an accurate forecast does not establish whether modifying an existing action would be beneficial]]></description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.33993v1</guid>
+    </item>
+    <item>
+      <title>Simulator-as-Proxy World Model for Robot Manipulation</title>
+      <link>https://arxiv.org/abs/2611.32786v2</link>
+      <description><![CDATA[Video world models for robots are increasingly conditioned on a simulated or rendered proxy of the scene, on the assumption that the video will show what the proxy shows. Testing this assumption requires a proxy whose state is explicit and can be perturbed. We present SimPWM (Simulator-as-Proxy Worl]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.32786v2</guid>
+    </item>
+    <item>
+      <title>RoboProbe: Benchmarking Physical Plausibility of Robot World Models</title>
+      <link>https://arxiv.org/abs/2611.32152v2</link>
+      <description><![CDATA[Evaluating the physical plausibility of generated videos is critical for reliable robotic planning with world models. These videos inform action proposal and assessment before real-world execution, so undetected physical violations can lead to erroneous assessments of action feasibility and safety. ]]></description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.32152v2</guid>
+    </item>
+    <item>
+      <title>SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation</title>
+      <link>https://arxiv.org/abs/2612.04110v1</link>
+      <description><![CDATA[Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation. Direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model ]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2612.04110v1</guid>
+    </item>
+    <item>
+      <title>RoMA: VLM as Universal Robot Policy via Environment Scaling</title>
+      <link>https://arxiv.org/abs/2611.41797v1</link>
+      <description><![CDATA[Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world mo]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.41797v1</guid>
+    </item>
+    <item>
+      <title>Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models</title>
+      <link>https://arxiv.org/abs/2611.39990v1</link>
+      <description><![CDATA[Joint-embedding world models predict the future in representation space, and a robot plans with them by scoring imagined outcomes against a goal. The score is written by hand: a distance between the latent rolled out to the horizon and the goal latent. It treats an implausible goal like a likely one]]></description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.39990v1</guid>
+    </item>
+    <item>
+      <title>DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation</title>
+      <link>https://arxiv.org/abs/2611.30907v1</link>
+      <description><![CDATA[World models facilitate planning and control in robotic manipulation by enabling agents to anticipate the consequences of their actions. However, they typically rely on action-labelled interaction data that is costly to acquire and difficult to scale. These models are also often tied to the specific]]></description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">arxiv:2611.30907v1</guid>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Embodied AI / VLA Dashboard — 重要进展</title>
+    <link>https://github.com/embodied-dashboard</link>
+    <description>具身智能 / VLA / 世界模型 / 仿真方向的跨源事件与精选，自动聚合论文、官方、媒体。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 16:59:47 -0000</lastBuildDate>
+    <item>
+      <title>iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation</title>
+      <link>https://arxiv.org/abs/2612.00389v1</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[论文] <a href="https://arxiv.org/abs/2612.00389v1">arXiv</a></li><li>[模型] <a href="https://huggingface.co/lerobot/MolmoAct2-LeRobot">LeRobot · Hugging Face</a></li></ul>]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:arxiv:2612.00389v1</guid>
+    </item>
+    <item>
+      <title>LIFE: Learning to Live: A Step Toward Lifelong Embodied Intelligence.</title>
+      <link>https://github.com/AgibotTech/LIFE</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[开源] <a href="https://github.com/AgibotTech/LIFE">智元机器人 · GitHub</a></li><li>[论文] <a href="https://arxiv.org/abs/2611.00180v3">arXiv</a></li></ul>]]></description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:github:AgibotTech/LIFE</guid>
+    </item>
+    <item>
+      <title>unitree_robotskills: Unitree RobotSkills is an out-of-the-box robot skill framework that lets Unitree robots (G1-D, R1-D, R1-7a) autonomously complete tasks in open, complex physical environments, powered by frontier AI models (GPT-6 Astra, Claude Fable 5.2, DeepSeek V4.1 Flash, Qwen 3.8 and more). No data collection or training: just write a skill to add a new task.</title>
+      <link>https://github.com/unitreerobotics/unitree_robotskills</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[开源] <a href="https://github.com/unitreerobotics/unitree_robotskills">宇树科技 · GitHub</a></li><li>[论文] <a href="https://arxiv.org/abs/2610.35671v1">arXiv</a></li></ul>]]></description>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:github:unitreerobotics/unitree_robotskills</guid>
+    </item>
+    <item>
+      <title>FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation</title>
+      <link>https://arxiv.org/abs/2609.36416v3</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[论文] <a href="https://arxiv.org/abs/2609.36416v3">arXiv</a></li><li>[模型] <a href="https://huggingface.co/lerobot/FineART-VLA-subtask-midtrained">LeRobot · Hugging Face</a></li></ul>]]></description>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:arxiv:2609.36416v3</guid>
+    </item>
+    <item>
+      <title>Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World</title>
+      <link>https://arxiv.org/abs/2612.11498v1</link>
+      <description><![CDATA[Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.11498v1</guid>
+    </item>
+    <item>
+      <title>OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination</title>
+      <link>https://arxiv.org/abs/2612.10940v1</link>
+      <description><![CDATA[Achieving generalizable humanoid loco-manipulation across diverse workspaces remains constrained by the scarcity of high-quality robot interaction data and limited onboard observations. Existing methods, often relying on costly real-world data collection and predominantly egocentric observations, st]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.10940v1</guid>
+    </item>
+    <item>
+      <title>W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts</title>
+      <link>https://arxiv.org/abs/2612.11015v1</link>
+      <description><![CDATA[Action chunking amortizes inference in vision-language-action policies, but during long-horizon manipulation a single chunk can span several skills. A policy must therefore decide which positions within a chunk need correction and how much of the chunk to execute before replanning. We introduce W-Mo]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.11015v1</guid>
+    </item>
+    <item>
+      <title>RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model</title>
+      <link>https://arxiv.org/abs/2612.12818v1</link>
+      <description><![CDATA[Vision-Language-Action (VLA) models have shown strong potential in robotic manipulation, but imitation-based training primarily encourages them to reproduce demonstrated actions. Such supervision does not explicitly require a model to capture the underlying action dynamics and interaction semantics.]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.12818v1</guid>
+    </item>
+    <item>
+      <title>GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling</title>
+      <link>https://arxiv.org/abs/2612.13192v1</link>
+      <description><![CDATA[Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fa]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.13192v1</guid>
+    </item>
+    <item>
+      <title>PRESAGE: Predictive RErouting for Safe Action GEneration</title>
+      <link>https://arxiv.org/abs/2612.14886v1</link>
+      <description><![CDATA[From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations. However, they have no mechanism to avoid collisions with a previously unseen or moving obstacle. We present PRESAGE, a training-free safety layer that uses a single co]]></description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.14886v1</guid>
+    </item>
+    <item>
+      <title>RobotDLSS: Sim-to-Real Rendering from Reference Images</title>
+      <link>https://arxiv.org/abs/2612.14021v1</link>
+      <description><![CDATA[Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyo]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.14021v1</guid>
+    </item>
+    <item>
+      <title>How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/02/peel</link>
+      <description><![CDATA[Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato a]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:rss:berkeley_bair:31665</guid>
+    </item>
+    <item>
+      <title>Self-Improvement in the Physical World</title>
+      <link>https://skild.ai/blogs/self-improvement-physical-world</link>
+      <description><![CDATA[FlowDPG uses reinforcement learning to improve flow-matching robot policies from real-world experience.]]></description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:html:skild_ai:self-improvement-physical-world</guid>
+    </item>
+    <item>
+      <title>Introducing Visual Vibration Inspection</title>
+      <link>https://bostondynamics.com/blog/introducing-visual-vibration-inspection</link>
+      <description><![CDATA[Boston Dynamics new visual vibration inspection helps maintenance teams identify subtle machinery movements that deserve a closer look.]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:html:boston_dynamics:introducing-visual-vibration-inspection</guid>
+    </item>
+    <item>
+      <title>mujoco 4.1.0 发布</title>
+      <link>https://github.com/google-deepmind/mujoco/releases/tag/4.1.0</link>
+      <description><![CDATA[Version 4.1.0 (December 1, 2026) Significant new features 1. Substantially improved CPU stepping performance in both double and single precision, averaging ~1.4x faster on x86-64 and ARM64 across our benchmark suite, including ~1.3x (~1.6x ARM64) on Unitree G1 with hands, ~2.1x on ALOHA, and ~2.2x (]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:github:google-deepmind/mujoco:4.1.0</guid>
+    </item>
+    <item>
+      <title>robotics-antigravity-plugin: GDM Robotics Skills for agentic robotics workflows across simulation and real robots.</title>
+      <link>https://github.com/google-deepmind/robotics-antigravity-plugin</link>
+      <description><![CDATA[GDM Robotics Skills for agentic robotics workflows across simulation and real robots.]]></description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:github:google-deepmind/robotics-antigravity-plugin</guid>
+    </item>
+    <item>
+      <title>Alpamayo2-Edge-Robotics（模型权重）</title>
+      <link>https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:hf:nvidia/Alpamayo2-Edge-Robotics</guid>
+    </item>
+  </channel>
+</rss>
