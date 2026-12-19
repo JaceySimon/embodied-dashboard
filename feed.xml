@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Embodied AI / VLA Dashboard — 重要进展</title>
+    <link>https://github.com/embodied-dashboard</link>
+    <description>具身智能 / VLA / 世界模型 / 仿真方向的跨源事件与精选，自动聚合论文、官方、媒体。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 19 Dec 2026 07:54:03 -0000</lastBuildDate>
+    <item>
+      <title>EgoCraft: A Recipe for Turning Human Experience into Robot Skills</title>
+      <link>https://arxiv.org/abs/2612.29351v1</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[论文] <a href="https://arxiv.org/abs/2612.29351v1">arXiv</a></li><li>[开源] <a href="https://github.com/AgibotTech/EgoCraft">智元机器人 · GitHub</a></li></ul>]]></description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:arxiv:2612.29351v1</guid>
+    </item>
+    <item>
+      <title>Dynamimic: Official code and A3 datasets for DynaMimic, a physics-informed world model for humanoid motion tracking.</title>
+      <link>https://github.com/AgibotTech/Dynamimic</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[开源] <a href="https://github.com/AgibotTech/Dynamimic">智元机器人 · GitHub</a></li><li>[论文] <a href="https://arxiv.org/abs/2611.32944v2">arXiv</a></li></ul>]]></description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:github:AgibotTech/Dynamimic</guid>
+    </item>
+    <item>
+      <title>iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation</title>
+      <link>https://arxiv.org/abs/2612.00389v1</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[论文] <a href="https://arxiv.org/abs/2612.00389v1">arXiv</a></li><li>[模型] <a href="https://huggingface.co/lerobot/MolmoAct2-LeRobot">LeRobot · Hugging Face</a></li></ul>]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:arxiv:2612.00389v1</guid>
+    </item>
+    <item>
+      <title>LIFE: Learning to Live: A Step Toward Lifelong Embodied Intelligence.</title>
+      <link>https://github.com/AgibotTech/LIFE</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[开源] <a href="https://github.com/AgibotTech/LIFE">智元机器人 · GitHub</a></li><li>[论文] <a href="https://arxiv.org/abs/2611.00180v3">arXiv</a></li></ul>]]></description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:github:AgibotTech/LIFE</guid>
+    </item>
+    <item>
+      <title>unitree_robotskills: Unitree RobotSkills is an out-of-the-box robot skill framework that lets Unitree robots (G1-D, R1-D, R1-7a) autonomously complete tasks in open, complex physical environments, powered by frontier AI models (GPT-6 Astra, Claude Fable 5.2, DeepSeek V4.1 Flash, Qwen 3.8 and more). No data collection or training: just write a skill to add a new task.</title>
+      <link>https://github.com/unitreerobotics/unitree_robotskills</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[开源] <a href="https://github.com/unitreerobotics/unitree_robotskills">宇树科技 · GitHub</a></li><li>[论文] <a href="https://arxiv.org/abs/2610.35671v1">arXiv</a></li></ul>]]></description>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:github:unitreerobotics/unitree_robotskills</guid>
+    </item>
+    <item>
+      <title>FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation</title>
+      <link>https://arxiv.org/abs/2609.36416v3</link>
+      <description><![CDATA[2 个来源（论文 / 官方 / 媒体）：<ul><li>[论文] <a href="https://arxiv.org/abs/2609.36416v3">arXiv</a></li><li>[模型] <a href="https://huggingface.co/lerobot/FineART-VLA-subtask-midtrained">LeRobot · Hugging Face</a></li></ul>]]></description>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">event:arxiv:2609.36416v3</guid>
+    </item>
+    <item>
+      <title>ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation</title>
+      <link>https://arxiv.org/abs/2612.27334v1</link>
+      <description><![CDATA[Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation benchmar]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.27334v1</guid>
+    </item>
+    <item>
+      <title>InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation</title>
+      <link>https://arxiv.org/abs/2612.21930v1</link>
+      <description><![CDATA[Simulation scales robot manipulation data with compute rather than human labor. Given a task scene and a privileged-state planning expert, demonstrations can be generated in parallel without per-trajectory teleoperation. We introduce InSpatio-R2S2R, an open-source real-to-sim-to-real system for deve]]></description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.21930v1</guid>
+    </item>
+    <item>
+      <title>Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation</title>
+      <link>https://arxiv.org/abs/2612.26675v1</link>
+      <description><![CDATA[In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence. On-policy distillation (OPD) provides dense teacher guidance but does not directly optimize task success and can c]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.26675v1</guid>
+    </item>
+    <item>
+      <title>Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos</title>
+      <link>https://arxiv.org/abs/2612.25745v1</link>
+      <description><![CDATA[Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas ope]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.25745v1</guid>
+    </item>
+    <item>
+      <title>Improving Generalist Policies via Contrastive Flow at Test-Time</title>
+      <link>https://arxiv.org/abs/2612.27445v1</link>
+      <description><![CDATA[Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet ]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.27445v1</guid>
+    </item>
+    <item>
+      <title>Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing</title>
+      <link>https://arxiv.org/abs/2612.25949v1</link>
+      <description><![CDATA[Vision-language-action (VLA) policies degrade under different deployment configurations such as repositioned cameras or reoriented robot bases even when tasks remain unchanged. Adapting to new configurations often requires new demonstrations. Some demonstration-free methods instead train auxiliary p]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.25949v1</guid>
+    </item>
+    <item>
+      <title>ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation</title>
+      <link>https://arxiv.org/abs/2612.28978v1</link>
+      <description><![CDATA[Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and re]]></description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:arxiv:2612.28978v1</guid>
+    </item>
+    <item>
+      <title>How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/02/peel</link>
+      <description><![CDATA[Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato a]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:rss:berkeley_bair:71219</guid>
+    </item>
+    <item>
+      <title>Self-Improvement in the Physical World</title>
+      <link>https://skild.ai/blogs/self-improvement-physical-world</link>
+      <description><![CDATA[FlowDPG uses reinforcement learning to improve flow-matching robot policies from real-world experience.]]></description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:html:skild_ai:self-improvement-physical-world</guid>
+    </item>
+    <item>
+      <title>Introducing Visual Vibration Inspection</title>
+      <link>https://bostondynamics.com/blog/introducing-visual-vibration-inspection</link>
+      <description><![CDATA[Boston Dynamics new visual vibration inspection helps maintenance teams identify subtle machinery movements that deserve a closer look.]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:html:boston_dynamics:introducing-visual-vibration-inspection</guid>
+    </item>
+    <item>
+      <title>IsaacSim v6.3.0 发布</title>
+      <link>https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0</link>
+      <description><![CDATA[Isaac Sim 6.3.0 GA Release Notes]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:github:isaac-sim/IsaacSim:v6.3.0</guid>
+    </item>
+    <item>
+      <title>Alpamayo2-Edge-Robotics（模型权重）</title>
+      <link>https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="false">pick:hf:nvidia/Alpamayo2-Edge-Robotics</guid>
+    </item>
+  </channel>
+</rss>
